@@ -4,7 +4,7 @@
     @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
     .dot{animation:pulse 2s ease infinite}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
 <line x1="0" y1="22" x2="1200" y2="22" stroke="#065f1e" stroke-width="1"/>
-<polyline class="wave" points="0,28 30,10 71,22 102,39 132,39 153,39 171,39 213,39 257,5 278,34 318,22 364,10 390,39 410,5 440,22 469,5 511,10 556,22 582,22 601,10 639,22 664,10 695,16 723,34 765,39 808,5 854,22 897,5 943,16 978,34 1019,22 1038,5 1070,22 1108,10 1141,22 1176,22 1199,28" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 8"/>
+<polyline class="wave" points="0,28 30,22 53,22 86,28 116,10 157,22 188,39 218,39 239,39 257,39 299,39 343,5 364,34 404,22 450,10 476,39 496,5 526,22 555,5 597,10 642,22 668,22 687,10 725,22 750,10 781,16 809,34 851,39 894,5 940,22 983,5 1029,16 1064,34 1105,22 1124,5 1156,22 1194,10" fill="none" stroke="#00ff41" stroke-width="2" stroke-dasharray="10 8"/>
 <circle class="dot" cx="600" cy="22" r="5" fill="#c8ff3d"/>
 <rect x="548" y="11" width="104" height="22" fill="#020604"/>
 <text x="600" y="27" font-family="'Courier New',ui-monospace,monospace" font-size="13" fill="#00b32d" text-anchor="middle" letter-spacing="2">///</text>
